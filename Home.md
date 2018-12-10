@@ -1,4 +1,4 @@
-Overall plans for porting:
+# Overall plans for porting:
 
 * Determine schema for schedule
 
@@ -7,3 +7,9 @@ Overall plans for porting:
 * Build step to populate text pages from Markdown source
 
 * Find a suitable long-term domain name
+
+# Immediate Issues
+
+* Current node packages have security warnings. Updating causes errors in start script.
+
+It may make more sense to do a fresh create-react-app, although will probably have to "eject" again to add custom build steps.
